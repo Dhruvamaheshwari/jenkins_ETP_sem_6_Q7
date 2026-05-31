@@ -21,7 +21,7 @@ pipeline{
         stage("clone")
         {
             steps{
-                git url: "",
+                git url: "https://github.com/Dhruvamaheshwari/jenkins_ETP_sem_6_Q7.git",
                 branch: "main"
             }
         }
